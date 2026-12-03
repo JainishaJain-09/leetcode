@@ -582,6 +582,7 @@
 | [0572-subtree-of-another-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/JainishaJain-09/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -600,6 +601,7 @@
 | [0547-number-of-provinces](https://github.com/JainishaJain-09/leetcode/tree/main/0547-number-of-provinces/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/JainishaJain-09/leetcode/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -633,6 +635,7 @@
 | [0572-subtree-of-another-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/JainishaJain-09/leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -661,6 +664,7 @@
 | [0572-subtree-of-another-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [2236-root-equals-sum-of-children](https://github.com/JainishaJain-09/leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
