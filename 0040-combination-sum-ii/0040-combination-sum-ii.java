@@ -1,27 +1,22 @@
 class Solution {
     public List<List<Integer>> combinationSum2(int[] candidates, int target) {
-        ArrayList<List<Integer>> ans = new ArrayList<>();
-        ArrayList<Integer> ds = new ArrayList<>();
+        ArrayList<List<Integer>> list=new ArrayList<>();
+        ArrayList<Integer> ans=new ArrayList<>();
         Arrays.sort(candidates);
-        result(0, candidates, ans, target, ds);
-        return ans;
+        solve(0,candidates,target,list,ans);
+        return list;
     }
-
-    public void result(int index, int[] candidates, ArrayList<List<Integer>> ans, int target, ArrayList<Integer> ds) {
-        if (target == 0) {
-            ans.add(new ArrayList<>(ds));
+    public void solve(int index,int[] candidates,int target,ArrayList<List<Integer>> list,ArrayList<Integer> ans){
+        if(target==0){
+            list.add(new ArrayList<>(ans));
             return;
         }
-        for (int i = index; i < candidates.length; i++) {
-            if (i > index && candidates[i] == candidates[i - 1]) {
-                continue;
-            }
-            if (candidates[i] > target) {
-                break;
-            }
-            ds.add(candidates[i]);
-            result(i + 1, candidates, ans, target - candidates[i], ds);
-            ds.remove(ds.size() - 1);
+        for(int i=index;i<candidates.length;i++){
+            if(i>index && candidates[i]==candidates[i-1]) continue;
+            if(candidates[i]>target) break;
+            ans.add(candidates[i]);
+            solve(i+1,candidates,target-candidates[i],list,ans);
+            ans.remove(ans.size()-1);
         }
     }
 }
