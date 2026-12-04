@@ -16,6 +16,7 @@
 | [0039-combination-sum](https://github.com/JainishaJain-09/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
 | [0045-jump-game-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0045-jump-game-ii/) | Medium |
+| [0046-permutations](https://github.com/JainishaJain-09/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/JainishaJain-09/leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0051-n-queens](https://github.com/JainishaJain-09/leetcode/tree/main/0051-n-queens/) | Hard |
@@ -544,6 +545,7 @@
 | [0022-generate-parentheses](https://github.com/JainishaJain-09/leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0039-combination-sum](https://github.com/JainishaJain-09/leetcode/tree/main/0039-combination-sum/) | Medium |
 | [0040-combination-sum-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0040-combination-sum-ii/) | Medium |
+| [0046-permutations](https://github.com/JainishaJain-09/leetcode/tree/main/0046-permutations/) | Medium |
 | [0047-permutations-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/JainishaJain-09/leetcode/tree/main/0051-n-queens/) | Hard |
 | [0078-subsets](https://github.com/JainishaJain-09/leetcode/tree/main/0078-subsets/) | Medium |
