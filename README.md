@@ -666,6 +666,7 @@
 | [0572-subtree-of-another-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/JainishaJain-09/leetcode/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/JainishaJain-09/leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
@@ -700,6 +701,7 @@
 | [0572-subtree-of-another-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0662-maximum-width-of-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 | [0993-cousins-in-binary-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/JainishaJain-09/leetcode/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2236-root-equals-sum-of-children](https://github.com/JainishaJain-09/leetcode/tree/main/2236-root-equals-sum-of-children/) | Easy |
@@ -753,6 +755,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
+| [0701-insert-into-a-binary-search-tree](https://github.com/JainishaJain-09/leetcode/tree/main/0701-insert-into-a-binary-search-tree/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
