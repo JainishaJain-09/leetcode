@@ -71,6 +71,7 @@
 | [0724-find-pivot-index](https://github.com/JainishaJain-09/leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/JainishaJain-09/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0860-lemonade-change](https://github.com/JainishaJain-09/leetcode/tree/main/0860-lemonade-change/) | Easy |
+| [0867-transpose-matrix](https://github.com/JainishaJain-09/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/JainishaJain-09/leetcode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/JainishaJain-09/leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/JainishaJain-09/leetcode/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
@@ -442,6 +443,7 @@
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0867-transpose-matrix](https://github.com/JainishaJain-09/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/JainishaJain-09/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3360-stone-removal-game](https://github.com/JainishaJain-09/leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/JainishaJain-09/leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -493,6 +495,7 @@
 | [0073-set-matrix-zeroes](https://github.com/JainishaJain-09/leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/JainishaJain-09/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/JainishaJain-09/leetcode/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0867-transpose-matrix](https://github.com/JainishaJain-09/leetcode/tree/main/0867-transpose-matrix/) | Easy |
 | [1901-find-a-peak-element-ii](https://github.com/JainishaJain-09/leetcode/tree/main/1901-find-a-peak-element-ii/) | Medium |
 | [2643-row-with-maximum-ones](https://github.com/JainishaJain-09/leetcode/tree/main/2643-row-with-maximum-ones/) | Easy |
 ## Linked List
